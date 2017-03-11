@@ -52,6 +52,8 @@ http://stackoverflow.com/questions/288861/eclipse-optimize-imports-to-include-st
 8. Mock w JMockito należy tworzyć wywołując statyczną metodę org.mockito.Mockito.mock lub skorzystać z annotacji @Mock i i dodatkowo w metodzie before() wywołać: MockitoAnnotations.initMocks(this);
 8.1.  Stub - w JMockito możliwe jest zdefiniowane zachowania metody stuba when(marketWatcher.getQuote(anyString())). thenReturn(uvsityCorp);
 8.2.  Stub - można sprawdzić liczbę wywołań metody: verify(sampleService, atLeast(12)).add(org.mockito.Matchers.anyInt(), org.mockito.Matchers.anyInt());
+8.3. Rzucaniem błędu dla metody void: doThrow(new IllegalStateException()).when(portfolio).buy(isA(Stock.class));
+8.4. when(sampleService.toString()).thenReturn("test1", "test2");
 
 
 
