@@ -33,4 +33,9 @@
     - hasItem - sprawdza czy istnieje element w kolekcji np. assertThat(salary, hasItem(50.00));
     - hasItems - sprawdza czy występują elementy w kolekcji np. assertThat(salary, hasItems(50.00, 200.00));
     - hasItem - sprawdza czy istnieje elementy spełniający warunek np. assertThat(lista, CoreMatchers.hasItem(CoreMatchers.is(0)));
+6.4. Matchers string
+    - startsWith - sprawdza czy ciąg znaków zaczyna się od: assertThat(name, startsWith("John"));
+    - endsWith - sprawdza czy ciąg znaków kończy się na: assertThat(name, endsWith("Dale"));
+    - containsString - sprawdza ciąg znaków zawiera: assertThat(name, containsString("Jr"));
+
 
