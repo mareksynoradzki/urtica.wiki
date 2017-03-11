@@ -17,4 +17,16 @@
    - org.junit.Assert.assertEquals(double1, double2, delta);
 3. Aby zignorować test należy skorzystać z adnotacji **@Ignore**("nazwa komentarza")
 4. Każdy test powinien być niezależny. Domyślnie kolejność wykonywania testów jest losowa. W szczególnych przypadkach można odpalić serię testów w kolejności alfabetycznie uwzględniając nazwę. W tym celu należy nad klasą dodać adnotacje **@FixMethodOrder(MethodSorters.NAME_ASCENDING)**
-5. Aby pominąć określony testy w zależności od środowiska należy skorzystać z klasy **org.junit.Assume**. Klasa zawiera metodę assumeThat która przyjmuje wartość logiczną. Jeśli nie zostanie ona spełniona, test zostanie pominięty. Na serwerze CI można zdefiniować zmienną np. mvn test -DIntegrTest=true w zależności od której będą odpalane testy integracyjne. Zmienną tą można pobrać w klasie testowej System.getProperty("IntegrTest")
+5. Aby pominąć określony testy w zależności od środowiska należy skorzystać z klasy **org.junit.Assume**. Klasa zawiera metodę assumeThat która przyjmuje wartość logiczną. Jeśli nie zostanie ona spełniona, test zostanie pominięty. Na serwerze CI można zdefiniować zmienną DIntegrTest np. mvn test -DIntegrTest=true w zależności od której będą odpalane testy integracyjne. Zmienną tą można pobrać w klasie testowej System.getProperty("IntegrTest")
+6. CoreMatchers (org.hamcrest.CoreMatchers)
+6.1. Matchers porównujące
+    - equalTo np. assertThat(age, equalTo(30));
+    - is np. assertThat(age, is(30));
+    - not np. assertThat(age, not(equalTo(33)));, assertThat(age, is(not(33)));
+6. Matchers łączące
+    - either - którykolwiek z warunków spełniony. Łączy się z or np. assertThat(marks, either(is(100.00)).or(is(90.9)));
+    - both - wszystkie warunki spełnione. Łaczy się z and. np. assertThat(marks, both(not(99.99)).and(not(60.00)));
+    - anyOf - podobny do either.assertThat(marks, anyOf(is(100.00),is(1.00),is(55.00),is(88.00),is(67.8)));
+    - allOf - podobny do both assertThat(marks, not(allOf(is(1.00),is(100.00), is(30.00))));
+    - not
+
