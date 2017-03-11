@@ -15,5 +15,5 @@
    - org.junit.Assert.assertNotNull(tes1);
    - org.junit.Assert.assertEquals(bigDecimal1, bigDecimal2);
    - org.junit.Assert.assertEquals(double1, double2, delta);
-
-
+3. Aby zignorować test należy skorzystać z adnotacji @Ignore("nazwa komentarza")
+4. Każdy test powinien być niezależny. Domyślnie kolejność wykonywania testów jest losowa. W szczególnych przypadkach można odpalić serię testów alfabetycznie po nazwie. Należy nad klasą dodać adnotacje @FixMethodOrder(MethodSorters.NAME_ASCENDING)
