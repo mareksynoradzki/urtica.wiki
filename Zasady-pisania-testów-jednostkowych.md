@@ -38,4 +38,8 @@
     - endsWith - sprawdza czy ciąg znaków kończy się na: assertThat(name, endsWith("Dale"));
     - containsString - sprawdza ciąg znaków zawiera: assertThat(name, containsString("Jr"));
 
+więcej o matchers na stronie 
+http://www.mkyong.com/tutorials/junit-tutorials/
+http://hamcrest.org/JavaHamcrest/javadoc/1.3/org/hamcrest/Matchers.html
+http://stackoverflow.com/questions/288861/eclipse-optimize-imports-to-include-static-imports  - organizacja importów statycznych
 
