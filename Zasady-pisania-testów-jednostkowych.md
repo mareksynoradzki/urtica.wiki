@@ -44,14 +44,14 @@ http://hamcrest.org/JavaHamcrest/javadoc/1.3/org/hamcrest/Matchers.html
 http://stackoverflow.com/questions/288861/eclipse-optimize-imports-to-include-static-imports  - organizacja importów statycznych
 
 7. Mocki
-7.1 Dummy - obiekty - atrapy które nic nie potrafią. Na tych obiektach nie wywołuje się operacji
-7.2 Stub  - obiekty posiadający zaimplementowane metody/metodę na potrzebę przypadku testowego
-7.3 Fake - obiekt będący instancją klasy rozszerzającą oryginalną klasę. Zazwyczaj nadpisuje metody
-7.4 Mock/Spy  - Zwraca odpowiednie wartości przy jego wywoływaniu. Możliwe zliczyć liczbę wywołań oraz parametry wywołań.
+7.1. Dummy - obiekty - atrapy które nic nie potrafią. Na tych obiektach nie wywołuje się operacji
+7.2. Stub  - obiekty posiadający zaimplementowane metody/metodę na potrzebę przypadku testowego
+7.3. Fake - obiekt będący instancją klasy rozszerzającą oryginalną klasę. Zazwyczaj nadpisuje metody
+7.4. Mock/Spy  - Zwraca odpowiednie wartości przy jego wywoływaniu. Możliwe zliczyć liczbę wywołań oraz parametry wywołań.
 
 8. Mock w JMockito należy tworzyć wywołując statyczną metodę org.mockito.Mockito.mock lub skorzystać z annotacji @Mock i i dodatkowo w metodzie before() wywołać: MockitoAnnotations.initMocks(this);
 8.1.  Stub - w JMockito możliwe jest zdefiniowane zachowania metody stuba when(marketWatcher.getQuote(anyString())). thenReturn(uvsityCorp);
-8.2  Stub - można sprawdzić liczbę wywołań metody: verify(sampleService, atLeast(12)).add(org.mockito.Matchers.anyInt(), org.mockito.Matchers.anyInt());
+8.2.  Stub - można sprawdzić liczbę wywołań metody: verify(sampleService, atLeast(12)).add(org.mockito.Matchers.anyInt(), org.mockito.Matchers.anyInt());
 
 
 
