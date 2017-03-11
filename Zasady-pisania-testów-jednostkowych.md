@@ -23,20 +23,16 @@ public class SameTest {
 	public void someTest1(){
 		System.out.print("Test1");
 	}
-	
 	@Test
 	public void someTest2(){
 		System.out.print("Test2");
 	}
-	
 	@After
 	public void after(){
 		System.out.println("Odpalany po każdym teście");
 	}
-	
 	@AfterClass
 	public static void afterClass(){
 		System.out.println("Odpalany tylko raz po zakończeniu ostatniego testu");
 	}
-	
 }`
