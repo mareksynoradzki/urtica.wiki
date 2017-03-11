@@ -23,10 +23,14 @@
     - equalTo np. assertThat(age, equalTo(30));
     - is np. assertThat(age, is(30));
     - not np. assertThat(age, not(equalTo(33)));, assertThat(age, is(not(33)));
-6. Matchers łączące
+6.2 Matchers łączące
     - either - którykolwiek z warunków spełniony. Łączy się z or np. assertThat(marks, either(is(100.00)).or(is(90.9)));
     - both - wszystkie warunki spełnione. Łaczy się z and. np. assertThat(marks, both(not(99.99)).and(not(60.00)));
     - anyOf - podobny do either.assertThat(marks, anyOf(is(100.00),is(1.00),is(55.00),is(88.00),is(67.8)));
     - allOf - podobny do both assertThat(marks, not(allOf(is(1.00),is(100.00), is(30.00))));
     - not
+6.3 Matchers kolekcje
+    - hasItem - sprawdza czy istnieje element w kolekcji np. assertThat(salary, hasItem(50.00));
+    - hasItems - sprawdza czy występują elementy w kolekcji np. assertThat(salary, hasItems(50.00, 200.00));
+    - hasItem - sprawdza czy istnieje elementy spełniający warunek np. assertThat(lista, CoreMatchers.hasItem(CoreMatchers.is(0)));
 
