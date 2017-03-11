@@ -5,7 +5,7 @@
 4. Każda metoda oznaczona jako test(@Test) musi być publiczna. Nazwa metody nie nie powinny zaczynać się od słowa test
 5.  
 
-`import org.junit.After;
+import org.junit.After;
 import org.junit.AfterClass;
 import org.junit.Before;
 import org.junit.BeforeClass;
@@ -35,4 +35,4 @@ public class SameTest {
 	public static void afterClass(){
 		System.out.println("Odpalany tylko raz po zakończeniu ostatniego testu");
 	}
-}`
+}
